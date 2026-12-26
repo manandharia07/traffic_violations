@@ -272,13 +272,6 @@ The system is intended for academic research and human verification. It should b
 
 Project-specific experimental figures are taken from the Major Project–I final review presentation.
 
-## Author
-
-**Manan Dharia**  
-M.Tech in Computer Science and Engineering  
-Institute of Technology, Nirma University, Ahmedabad, India
-
-**Faculty guide:** Dr. Sharada Valiveti
 
 ## License
 
